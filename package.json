@@ -1,0 +1,48 @@
+{
+  "name": "remaster-twitter-agent",
+  "version": "1.0.0",
+  "description": "AI-powered Twitter agent for Remaster.io - Web3 legal infrastructure viral content generation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "agent": "tsx src/cli.ts",
+    "analyze": "tsx src/cli.ts analyze",
+    "generate": "tsx src/cli.ts generate",
+    "ingest": "tsx src/cli.ts ingest",
+    "schedule": "tsx src/cli.ts schedule"
+  },
+  "keywords": [
+    "twitter",
+    "agent",
+    "remaster",
+    "web3",
+    "ai",
+    "viral",
+    "content",
+    "legal",
+    "nft"
+  ],
+  "author": "Remaster Team",
+  "license": "MIT",
+  "dependencies": {
+    "anthropic": "^0.30.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.0",
+    "twitter-api-v2": "^1.15.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
