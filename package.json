@@ -8,6 +8,7 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "tsx src/index.ts",
+    "web": "tsx src/web/server.ts",
     "agent": "tsx src/cli.ts",
     "analyze": "tsx src/cli.ts analyze",
     "generate": "tsx src/cli.ts generate",
@@ -28,16 +29,20 @@
   "author": "Remaster Team",
   "license": "MIT",
   "dependencies": {
-    "anthropic": "^0.30.0",
+    "@anthropic-ai/sdk": "^0.30.0",
     "axios": "^1.6.0",
     "cheerio": "^1.0.0-rc.12",
     "commander": "^11.1.0",
+    "cors": "^2.8.5",
     "dotenv": "^16.3.1",
+    "express": "^4.18.2",
     "openai": "^4.20.0",
     "twitter-api-v2": "^1.15.0",
     "zod": "^3.22.4"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
     "@types/node": "^20.10.0",
     "tsx": "^4.6.0",
     "typescript": "^5.3.0"
